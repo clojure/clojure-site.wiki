@@ -15,6 +15,8 @@ http://www.tryclj.com/
 
 https://www.4clojure.com/
 
+http://clojurekoans.com/
+
 # Documentation
 
 https://clojure.github.io/clojure/clojure.core-api.html
