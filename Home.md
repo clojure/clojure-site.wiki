@@ -7,3 +7,11 @@ Welcome to the clojure-site wiki!
 
 http://www.braveclojure.com/
 
+# online-repls
+
+https://www.4clojure.com/
+
+# Real-time chat communities
+
+http://clojurians.net/
+
