@@ -15,6 +15,12 @@ http://www.tryclj.com/
 
 https://www.4clojure.com/
 
+# Documentation
+
+https://clojure.github.io/clojure/clojure.core-api.html
+
+https://clojuredocs.org/
+
 # Real-time chat communities
 
 http://clojurians.net/
