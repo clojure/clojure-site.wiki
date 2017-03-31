@@ -19,3 +19,6 @@ https://www.4clojure.com/
 
 http://clojurians.net/
 
+# other curated lists
+
+http://www.lispcast.com/ultimate-guide-to-learning-clojure-for-free
