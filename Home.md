@@ -7,6 +7,8 @@ Welcome to the clojure-site wiki!
 
 http://www.braveclojure.com/
 
+http://www.unexpected-vortices.com/clojure/brief-beginners-guide/
+
 # online-repls
 
 http://www.tryclj.com/
